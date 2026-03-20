@@ -1,0 +1,46 @@
+import { PermissionFlagsBits } from 'discord.js';
+
+export class Permissions {
+    static readonly AddReactions = PermissionFlagsBits.AddReactions;
+    static readonly Administrator = PermissionFlagsBits.Administrator;
+    static readonly AttachFiles = PermissionFlagsBits.AttachFiles;
+    static readonly BanMembers = PermissionFlagsBits.BanMembers;
+    static readonly ChangeNickname = PermissionFlagsBits.ChangeNickname;
+    static readonly Connect = PermissionFlagsBits.Connect;
+    static readonly CreateInstantInvite = PermissionFlagsBits.CreateInstantInvite;
+    static readonly CreatePrivateThreads = PermissionFlagsBits.CreatePrivateThreads;
+    static readonly CreatePublicThreads = PermissionFlagsBits.CreatePublicThreads;
+    static readonly DeafenMembers = PermissionFlagsBits.DeafenMembers;
+    static readonly EmbedLinks = PermissionFlagsBits.EmbedLinks;
+    static readonly KickMembers = PermissionFlagsBits.KickMembers;
+    static readonly ManageChannels = PermissionFlagsBits.ManageChannels;
+    static readonly ManageEmojisAndStickers = PermissionFlagsBits.ManageEmojisAndStickers;
+    static readonly ManageEvents = PermissionFlagsBits.ManageEvents;
+    static readonly ManageGuild = PermissionFlagsBits.ManageGuild;
+    static readonly ManageMessages = PermissionFlagsBits.ManageMessages;
+    static readonly ManageNicknames = PermissionFlagsBits.ManageNicknames;
+    static readonly ManageRoles = PermissionFlagsBits.ManageRoles;
+    static readonly ManageThreads = PermissionFlagsBits.ManageThreads;
+    static readonly ManageWebhooks = PermissionFlagsBits.ManageWebhooks;
+    static readonly MentionEveryone = PermissionFlagsBits.MentionEveryone;
+    static readonly ModerateMembers = PermissionFlagsBits.ModerateMembers;
+    static readonly MoveMembers = PermissionFlagsBits.MoveMembers;
+    static readonly MuteMembers = PermissionFlagsBits.MuteMembers;
+    static readonly PrioritySpeaker = PermissionFlagsBits.PrioritySpeaker;
+    static readonly ReadMessageHistory = PermissionFlagsBits.ReadMessageHistory;
+    static readonly RequestToSpeak = PermissionFlagsBits.RequestToSpeak;
+    static readonly SendMessages = PermissionFlagsBits.SendMessages;
+    static readonly SendMessagesInThreads = PermissionFlagsBits.SendMessagesInThreads;
+    static readonly SendTTSMessages = PermissionFlagsBits.SendTTSMessages;
+    static readonly SendVoiceMessages = PermissionFlagsBits.SendVoiceMessages;
+    static readonly Speak = PermissionFlagsBits.Speak;
+    static readonly Stream = PermissionFlagsBits.Stream;
+    static readonly UseApplicationCommands = PermissionFlagsBits.UseApplicationCommands;
+    static readonly UseEmbeddedActivities = PermissionFlagsBits.UseEmbeddedActivities;
+    static readonly UseExternalEmojis = PermissionFlagsBits.UseExternalEmojis;
+    static readonly UseExternalStickers = PermissionFlagsBits.UseExternalStickers;
+    static readonly UseVAD = PermissionFlagsBits.UseVAD;
+    static readonly ViewAuditLog = PermissionFlagsBits.ViewAuditLog;
+    static readonly ViewChannel = PermissionFlagsBits.ViewChannel;
+    static readonly ViewGuildInsights = PermissionFlagsBits.ViewGuildInsights;
+}
